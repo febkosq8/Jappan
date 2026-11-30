@@ -206,8 +206,8 @@ importers:
         specifier: 7.2.0
         version: 7.2.0(@discord-player/extractor@7.2.0)(mediaplex@1.0.0)(supports-color@7.2.0)(tsx@4.23.15)(yaml@2.9.1)
       discord-player-spotify:
-        specifier: 1.1.9
-        version: 1.1.9
+        specifier: 1.1.10
+        version: 1.1.10
       discord-player-youtubei:
         specifier: 3.1.0
         version: 3.1.0(bgutils-js@4.0.3)(googlevideo@5.0.1)
@@ -1638,8 +1638,8 @@ packages:
   discord-api-types@0.38.59:
     resolution: {integrity: sha512-LZqh8gvWU/Bhl9qEVIRLeLJuaPGO7rA26IXLrXnMcjXxofh/h5UhP6notfCTj4X5kR1ogMvVgcrVYIuynY/CxQ==}
 
-  discord-player-spotify@1.1.9:
-    resolution: {integrity: sha512-LASyWjB/645/JyPLiN1gVKVjRrwDm6gHYgbG8ekq5dVWnsBQ1AU8B377b0kBnTuP2VzNl/bNO6wHctaNtI+n9A==}
+  discord-player-spotify@1.1.10:
+    resolution: {integrity: sha512-sJVGCiJMf8Q/FH4dLiA9a5jY3j3lho6gxngO0xmchGKvrRV+Aa42LO3zmdzoGPGbefDT0UoAdUf0dxYJfgNJIA==}
 
   discord-player-youtubei@3.1.0:
     resolution: {integrity: sha512-+EoZZh0SCc2m5NDxbRHCv0JpZEGFksEuGZxfztUYChVfdZt0fCbvNgY0xgJ0N6PNKxoXKVNF7PT4i1oWyvWoEg==}
@@ -3779,7 +3779,7 @@ snapshots:
 
   discord-api-types@0.38.59: {}
 
-  discord-player-spotify@1.1.9:
+  discord-player-spotify@1.1.10:
     dependencies:
       acorn: 8.19.0
       node-html-parser: 7.1.0
