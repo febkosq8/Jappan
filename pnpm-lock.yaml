@@ -230,8 +230,8 @@ importers:
         specifier: 2.10.0
         version: 2.10.0
       simple-ytdl-core:
-        specifier: 1.2.2
-        version: 1.2.2(@noble/hashes@2.4.0)
+        specifier: 1.2.4
+        version: 1.2.4(@noble/hashes@2.4.0)
       socket.io:
         specifier: 4.8.4
         version: 4.8.4(bufferutil@4.2.0)(supports-color@7.2.0)
@@ -2463,8 +2463,8 @@ packages:
   signal-exit@3.0.7:
     resolution: {integrity: sha512-wnD2ZE+l+SPC/uoS0vXeE9L1+0wuaMqKlfz9AMUo38JsyLSBWSFcHR1Rri62LZc12vLr1gb3jl7iwQhgwpAbGQ==}
 
-  simple-ytdl-core@1.2.2:
-    resolution: {integrity: sha512-8JbIO/ONQokSqaThEuVKcA39NJHb+eVpl2OLYI0cCagyNceWI/KMIK/60qusTT2PPm9hypqOaDsVX4VtXAnDGA==}
+  simple-ytdl-core@1.2.4:
+    resolution: {integrity: sha512-kKElIzz7hwqc5kyeaKeHu7AJnlrXal2Xw5GHj7RYAV8CQ0+wnG6wDgK3aocPcslxfoz+9DuzylmHtB6ERIqQug==}
 
   socket.io-adapter@2.5.8:
     resolution: {integrity: sha512-6Oy52pbg+kvdCVvjcN+FnY7BvxZ7cIHNScbvztT/It5d0vbwoJoVZmF2gjJmnV0/4WlXRfG15zc45ySk9Ah8bw==}
@@ -4671,7 +4671,7 @@ snapshots:
 
   signal-exit@3.0.7: {}
 
-  simple-ytdl-core@1.2.2(@noble/hashes@2.4.0):
+  simple-ytdl-core@1.2.4(@noble/hashes@2.4.0):
     dependencies:
       '@napi-rs/canvas': 1.1.1
       jsdom: 29.0.1(@noble/hashes@2.4.0)
