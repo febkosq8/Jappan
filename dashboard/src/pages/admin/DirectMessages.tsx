@@ -879,12 +879,6 @@ export default function DirectMessages() {
 																	size="md"
 																	showId={false}
 																/>
-																<div className="flex min-w-0 items-center gap-1 text-xs text-muted-foreground">
-																	<span className="min-w-0 break-all">
-																		Message ID: {message.id}
-																	</span>
-																	<CopyIdButton id={message.id} label="Message ID" />
-																</div>
 																<time
 																	className="text-xs text-muted-foreground"
 																	dateTime={new Date(
@@ -896,6 +890,10 @@ export default function DirectMessages() {
 																	)}
 																</time>
 															</div>
+															<div
+																aria-hidden="true"
+																className="mt-2 border-t border-border/70"
+															/>
 															{message.content && (
 																<p className="mt-1 whitespace-pre-wrap wrap-break-word">
 																	{message.content}
@@ -960,6 +958,14 @@ export default function DirectMessages() {
 																	/>
 																</p>
 															))}
+															<div className="mt-2 flex justify-end border-t border-border/70 pt-2">
+																<div className="flex min-w-0 items-center gap-1 text-xs text-muted-foreground">
+																	<span className="min-w-0 break-all">
+																		Message ID: {message.id}
+																	</span>
+																	<CopyIdButton id={message.id} label="Message ID" />
+																</div>
+															</div>
 														</li>
 													))}
 												</ol>
