@@ -380,12 +380,12 @@ export default function WebPlayer() {
 								)}
 							</div>
 						</div>
-						<div className="grid gap-x-8 gap-y-4 sm:grid-cols-[auto_minmax(0,1fr)_auto_auto]">
+						<div className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
 							<div className="min-w-0">
 								<p className="text-sm font-semibold text-muted-foreground">Owner</p>
 								<UserDisplay user={session.owner} showId={false} />
 							</div>
-							<div className="min-w-0">
+							<div className="min-w-0 sm:col-start-1 sm:row-start-2">
 								<p className="text-sm font-semibold text-muted-foreground">Last change</p>
 								{session.lastChangedBy ? (
 									<div className="min-w-0">
@@ -405,24 +405,24 @@ export default function WebPlayer() {
 									<p className="text-sm text-muted-foreground">No changes yet</p>
 								)}
 							</div>
-							<div className="min-w-0">
+							<div className="min-w-0 sm:col-start-2 sm:row-start-1">
 								<p className="text-sm font-semibold text-muted-foreground">Access</p>
 								<div className="flex h-10 items-center">
-									<Tag variant={session.locked ? "warning" : "success"} size="xs">
+									<Tag variant={session.locked ? "warning" : "success"} size="sm">
 										{session.locked ? (
-											<FiLock className="mr-1 size-3" aria-hidden="true" />
+											<FiLock className="mr-1 size-4" aria-hidden="true" />
 										) : (
-											<FiUnlock className="mr-1 size-3" aria-hidden="true" />
+											<FiUnlock className="mr-1 size-4" aria-hidden="true" />
 										)}
 										{session.locked ? "Locked" : "Unlocked"}
 									</Tag>
 								</div>
 							</div>
-							<div className="min-w-0">
+							<div className="min-w-0 sm:col-start-2 sm:row-start-2">
 								<p className="text-sm font-semibold text-muted-foreground">Web player connection</p>
 								<div className="flex h-10 items-center">
-									<Tag variant={connection.variant} size="xs" title={connection.description}>
-										<connection.Icon className="mr-1 size-3" aria-hidden="true" />
+									<Tag variant={connection.variant} size="sm" title={connection.description}>
+										<connection.Icon className="mr-1 size-4" aria-hidden="true" />
 										{connection.label}
 									</Tag>
 								</div>
