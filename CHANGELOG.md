@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Updated the minimum Node.js version to 26.15.1.
 - Updated the bot and dashboard dependencies.
+- Improved the dashboard player session layout, including clearer owner and change details and more prominent access and connection status.
+- Improved admin direct-message readability with message IDs at the bottom of each message and clearer separation between messages and their details.
 
 ## [2.1.6] - 2026-11-16
 
