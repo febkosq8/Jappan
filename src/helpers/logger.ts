@@ -72,7 +72,7 @@ export function writeLog({
 		timestampEnabled = process.env.LOG_TIMESTAMP === "true";
 	}
 
-	const timestamp = timestampEnabled ? dim(new Date().toISOString().slice(11, 19)) : undefined;
+	const timestamp = timestampEnabled ? dim(new Date().toISOString()) : undefined;
 	const label = levelColors[level](bold(level.toUpperCase()));
 	const categoryLabel = categoryColors[category](bold(category));
 	const timestampLabel = timestamp ? `[${timestamp}] ` : "";
